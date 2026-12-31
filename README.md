@@ -1,16 +1,56 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sachin Yadav</h1>
+<h3 align="center">BCA Student | Python Developer | DSA Enthusiast</h3>
 
-<!--
-**Sachin-74/Sachin-74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 Pursuing BCA (2nd Year)
+- 🏫 C. V. Raman Global University, Odisha
+- 📅 Batch: 2025–2028
+- 🌱 Currently learning Python, Java and DSA
+- 💻 Interested in Web Development and Data Analytics
+- 🎯 Goal: Become a Software Developer
+- 📍 India
 
-Here are some ideas to get you started:
+## 🛠️ Programming Languages
+- C
+- C++
+- Python
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Web Development
+- HTML
+- CSS
+- JavaScript
+
+## 🧰 Tools & Technologies
+- Git
+- GitHub
+- VS Code
+- MySQL
+
+## 📚 Currently Learning
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Machine Learning
+- Database Management System
+
+## 📂 Projects
+- 🚆 Railway Management System
+- 📚 Library Feedback System
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sachin-74&show_icons=true&theme=tokyonight)
+
+## 🔥 GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=Sachin-74&theme=tokyonight)
+
+## 💻 Top Languages
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin-74&layout=compact&theme=tokyonight)
+
+## 🤝 Connect With Me
+- LinkedIn:(https://www.linkedin.com/in/sachin-yadav-13639b357/)
+- Email: yadavsachin7033996674@gmail.com
+
+## ⚡ Quote
+"Learning today, building tomorrow."
+
+⭐ Thanks for visiting my profile!
