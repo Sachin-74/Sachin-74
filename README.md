@@ -10,22 +10,23 @@
 - 🎯 Goal: Become a Software Developer
 - 📍 India
 
-<h2 align="center">🚀 Tech Stack</h2>
+<h2 align="center">💻 Programming Languages</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,mysql,html,css,js,git,github,vscode&perline=6" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,mysql&theme=dark" />
 </p>
 
-## 🌐 Web Development
-- HTML
-- CSS
-- JavaScript
+<h2 align="center">🌐 Web Development</h2>
 
-## 🧰 Tools & Technologies
-- Git
-- GitHub
-- VS Code
-- MySQL
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+</p>
+
+<h2 align="center">🧰 Tools & Technologies</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark" />
+</p>
 
 ## 📚 Currently Learning
 - Data Structures and Algorithms
