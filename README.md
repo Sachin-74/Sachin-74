@@ -38,9 +38,6 @@
 - 🚆 Railway Management System
 - 📚 Library Feedback System
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sachin-74&show_icons=true&theme=tokyonight)
-
 ## 🔥 GitHub Streak
 ![GitHub Streak](https://streak-stats.demolab.com?user=Sachin-74&theme=tokyonight)
 
