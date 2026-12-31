@@ -5,6 +5,15 @@
 <br>
 
 
+```html
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:7C3AED&height=220&section=header&text=SACHIN%20YADAV&fontSize=50&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Code%20%7C%20Create%20%7C%20Innovate&descSize=16&descAlignY=65&descColor=CBD5E1" width="100%"/>
+
+</div>
+```
+
+
 <h1 align="center">Hi 👋, I'm Sachin Yadav</h1>
 <h3 align="center">CSE Student | Python Developer | DSA Enthusiast</h3>
 
