@@ -10,11 +10,11 @@
 - 🎯 Goal: Become a Software Developer
 - 📍 India
 
-## 🛠️ Programming Languages
-- C
-- C++
-- Python
-- SQL
+<h2 align="center">💻 Programming Languages</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,mysql&theme=dark" />
+</p>
 
 ## 🌐 Web Development
 - HTML
