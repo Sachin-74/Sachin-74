@@ -41,9 +41,7 @@
 ## 🔥 GitHub Streak
 ![GitHub Streak](https://streak-stats.demolab.com?user=Sachin-74&theme=tokyonight)
 
-## 💻 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin-74&layout=compact&theme=tokyonight)
-
+## My LeetCode Profile
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode)](https://leetcode.com/u/Sachin-674/)
 
 
