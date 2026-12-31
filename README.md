@@ -10,10 +10,10 @@
 - 🎯 Goal: Become a Software Developer
 - 📍 India
 
-<h2 align="center">💻 Programming Languages</h2>
+<h2 align="center">🛠️ Languages and Technologies</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,mysql&perline=10" />
 </p>
 
 ## 🌐 Web Development
