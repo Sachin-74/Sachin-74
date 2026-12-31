@@ -6,10 +6,10 @@
 
 
 <h1 align="center">Hi 👋, I'm Sachin Yadav</h1>
-<h3 align="center">BCA Student | Python Developer | DSA Enthusiast</h3>
+<h3 align="center">CSE Student | Python Developer | DSA Enthusiast</h3>
 
 ## 🚀 About Me
-- 🎓 Pursuing BCA (2nd Year)
+- 🎓 Pursuing CSE (2nd Year)
 - 🏫 C. V. Raman Global University, Odisha
 - 📅 Batch: 2025–2028
 - 🌱 Currently learning Python, Java and DSA
