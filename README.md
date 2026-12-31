@@ -1,3 +1,10 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:7C3AED&height=220&section=header&text=WELCOME%2C%20CURIOUS%20MIND!&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=YOU%27VE%20JUST%20ENTERED%20A%20SPACE%20WHERE%20EVERY%20LINE%20OF%20CODE%20IS%20A%20STEP%20FORWARD.%20%F0%9F%9A%80&descSize=16&descAlignY=65&descColor=CBD5E1" width="100%"/>
+
+<br>
+
+
 <h1 align="center">Hi 👋, I'm Sachin Yadav</h1>
 <h3 align="center">BCA Student | Python Developer | DSA Enthusiast</h3>
 
