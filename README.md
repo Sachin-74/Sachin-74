@@ -44,6 +44,9 @@
 ## 💻 Top Languages
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sachin-74&layout=compact&theme=tokyonight)
 
+## My LeetCode Profile
+[LeetCode](https://leetcode.com/u/Sachin-674/)
+
 ## 🤝 Connect With Me
 - LinkedIn:(https://www.linkedin.com/in/sachin-yadav-13639b357/)
 - Email: yadavsachin7033996674@gmail.com
